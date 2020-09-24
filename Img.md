@@ -1,1 +1,0 @@
-![Login](https://media.forgecdn.net/attachments/thumbnails/314/266/310/172/abyssui_textupack-login.gif)
